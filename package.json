@@ -1,0 +1,17 @@
+{
+  "name": "pedido-api",
+  "version": "1.0.0",
+  "description": "API REST de pedidos com transformação de JSON usando Node.js",
+  "main": "src/app.js",
+  "scripts": {
+    "dev": "node --watch src/app.js",
+    "start": "node src/app.js"
+  },
+  "keywords": ["node", "express", "api", "sqlite"],
+  "author": "Gustavo Bizol",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "sqlite3": "^5.1.7"
+  }
+}
